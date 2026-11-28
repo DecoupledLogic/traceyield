@@ -275,7 +275,7 @@ def ingest(conn, providers=None, capture=None):
     n_files = n_recs = 0
     for prov in providers:
         for root in prov.roots():
-            for f in glob.glob(os.path.join(root, "**", "*.jsonl"), recursive=True):
+            for f in sorted(glob.glob(os.path.join(root, "**", "*.jsonl"), recursive=True)):
                 try:
                     for rec in prov.parse_file(f):
                         write(conn, rec, verbatim)
