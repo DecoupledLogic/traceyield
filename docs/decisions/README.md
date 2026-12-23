@@ -16,14 +16,15 @@ Decision records for **traceyield**. Each captures a decision, its context, and 
 | 0010 | [Run extraction: one session, its subagents and Codex sessions as a JSON document read from the provider logs](0010-run-extraction-json-from-provider-logs.md) | Drafted | 2026-11-25 |
 | 0011 | [Count each Claude model request once: merge records that repeat one request's usage](0011-count-each-claude-model-request-once.md) | Drafted | 2026-11-25 |
 | 0012 | [Price by model version: per-model rate cards with their own cache rates](0012-price-by-model-version-per-model-rate-cards.md) | Drafted | 2026-11-25 |
+| 0013 | [Measure human-AI work economics through a bounded TraceYield pilot](0013-human-ai-work-economics-pilot.md) | Drafted | 2026-12-23 |
 
 ## Statistics
 
 | Status | Count |
 |--------|-------|
 | Accepted | 1 |
-| Drafted | 11 |
-| **Total** | **12** |
+| Drafted | 12 |
+| **Total** | **13** |
 
 ---
-*Last Updated: 2026-11-25*
+*Last Updated: 2026-12-23*
